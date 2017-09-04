@@ -2,6 +2,7 @@
 
 ## 工具:
 - 一台路由器，网线
+- 9V UPS 不间断电源(可选)
 - 一台Windows电脑
 - 一个电信CT-Young账号
 - iMakar CT-Young客户端 [下载地址](https://github.com/still-night/iMakar-CTYoung-Client/releases)
@@ -24,5 +25,6 @@
 * 如果想让路由器一直不断电，可以购买UPS不间断电源
 * 如果不能登陆，请尝试注销手机，电脑的CT-Young官方客户端后再试
 * 如果遇到问题，请通过下面的邮箱给我反馈
+
 
 **作者:iMakar@qq.com**
