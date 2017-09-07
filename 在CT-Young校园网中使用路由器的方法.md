@@ -5,7 +5,7 @@
 - 9V UPS 不间断电源(可选) 
 - 一台Windows电脑
 - 一个电信CT-Young账号
-- iMakar CT-Young客户端 [下载地址](https://github.com/still-night/iMakar-CTYoung-Client/releases)
+- **iMakar CT-Young客户端 [下载地址](https://github.com/still-night/iMakar-CTYoung-Client/releases)**
 
 ## 步骤:
 
